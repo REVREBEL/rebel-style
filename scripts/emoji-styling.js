@@ -20,7 +20,6 @@ referrerpolicy="no-referrer"
 crossorigin="anonymous" 
 >
 </script>
-
 <!-- END Emoji Styling Module -->
 */
 (function () {
